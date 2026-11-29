@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "عزم | AZM AI",
+  "version": "1.0.0",
+  "description": "رفيقك الذكي للدراسة والتركيز في اللوحة الجانبية للمتصفح.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "storage", "tabs"],
+  "host_permissions": ["http://127.0.0.1:8787/*", "http://localhost:8787/*"],
+  "background": { "service_worker": "service-worker.js" },
+  "action": { "default_title": "فتح عزم" },
+  "side_panel": { "default_path": "sidepanel.html" }
+}
